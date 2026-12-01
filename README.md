@@ -56,6 +56,10 @@ Performed SQL analysis to investigate:
 
 ## Power BI Dashboard
 Created an interactive dashboard to visualize delivery performance, order distribution, and important business KPIs.
+### Dashboard Preview
+
+![Olist E-Commerce Delivery Performance Dashboard](dashboard/dashboard_preview.png)
+
 
 ## Key Findings
 - 8.11% of orders were classified as late.
